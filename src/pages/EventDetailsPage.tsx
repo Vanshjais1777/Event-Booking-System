@@ -56,7 +56,7 @@ export default function EventDetailsPage() {
         numTickets: quantity,
       });
 
-      navigate(`/booking/${booking.id}`);
+      navigate(`/booking-confirmation/${booking.id}`);
     } catch (error) {
       console.error('Error creating booking:', error);
       alert('Failed to create booking. Please try again.');
